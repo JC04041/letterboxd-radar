@@ -2392,5 +2392,19 @@
   "tmdb": 18311,
   "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/4/3/4/40434-days-of-being-wild-0-600-0-900-crop.jpg?v=6d9f15154f",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1607509403",
+  "slug": "rio-bravo",
+  "title": "Rio Bravo",
+  "year": 1959,
+  "watchedDate": "2026-11-29",
+  "published": "Sun, 29 Nov 2026 15:48:11 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": true,
+  "tmdb": 301,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/5/8/51758-rio-bravo-0-600-0-900-crop.jpg?v=ee2a54d80b",
+  "review": ""
  }
 ]
