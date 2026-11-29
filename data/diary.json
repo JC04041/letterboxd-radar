@@ -2406,5 +2406,19 @@
   "tmdb": 301,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/5/8/51758-rio-bravo-0-600-0-900-crop.jpg?v=ee2a54d80b",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1608563529",
+  "slug": "uncle-buck",
+  "title": "Uncle Buck",
+  "year": 1989,
+  "watchedDate": "2026-11-29",
+  "published": "Mon, 30 Nov 2026 08:08:24 +1300",
+  "rewatch": false,
+  "rating": 3,
+  "liked": false,
+  "tmdb": 2616,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/1/8/7/50187-uncle-buck-0-600-0-900-crop.jpg?v=dbb332d27c",
+  "review": ""
  }
 ]
