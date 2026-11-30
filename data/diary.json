@@ -2434,5 +2434,19 @@
   "tmdb": 41059,
   "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/9/4/2/23942-make-way-for-tomorrow-0-600-0-900-crop.jpg?v=f7f403d5a7",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1609910024",
+  "slug": "the-mosquito-bowl",
+  "title": "The Mosquito Bowl",
+  "year": 2026,
+  "watchedDate": "2026-11-30",
+  "published": "Tue, 1 Dec 2026 03:46:01 +1300",
+  "rewatch": false,
+  "rating": 2,
+  "liked": false,
+  "tmdb": 1458300,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/5/1/7/2/1335172-the-mosquito-bowl-0-600-0-900-crop.jpg?v=a885ab3b99",
+  "review": ""
  }
 ]

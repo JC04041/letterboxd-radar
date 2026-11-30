@@ -1,8 +1,9 @@
 {
- "watchedTotal": 2210,
+ "watchedTotal": 2211,
  "recent": [
   "madden-2026",
   "the-further-mis-adventures-of-cliff-booth",
+  "the-mosquito-bowl",
   "clayface",
   "animals-2026",
   "godzilla-minus-zero",
@@ -71,8 +72,7 @@
   "outcome",
   "faces-of-death-2026",
   "the-super-mario-galaxy-movie",
-  "they-will-kill-you",
-  "the-drama"
+  "they-will-kill-you"
  ],
  "watchlist": [
   "gentle-monster",
@@ -90,16 +90,16 @@
  ],
  "listsIndex": [
   {
+   "slug": "2026-ranked",
+   "title": "2026 Ranked",
+   "count": 149,
+   "description": ""
+  },
+  {
    "slug": "favourite-from-my-top-100-filmmakers",
    "title": "Favourite From My Top 100 Filmmakers",
    "count": 100,
    "description": "1. Martin Scorsese 2. Paul Thomas Anderson 3. Christopher Nolan 4. David Fincher 5. Quentin Tarantino 6. Damien Chazelle 7. Miloš Forman 8. Richard Linklater 9. Denis Villeneuve 10. Michael Mann 11. Jacques Demy 12. Peter"
-  },
-  {
-   "slug": "2026-ranked",
-   "title": "2026 Ranked",
-   "count": 148,
-   "description": ""
   },
   {
    "slug": "fincher-ranked-updated-2026",
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 148,
+   "count": 149,
    "ranked": true,
-   "updated": "2026-11-26T13:24:06.431Z",
+   "updated": "2026-11-30T14:46:09.561Z",
    "at": "2026-11-30",
    "items": [
     [
@@ -3220,6 +3220,10 @@
     [
      "the-further-mis-adventures-of-cliff-booth",
      3.5
+    ],
+    [
+     "the-mosquito-bowl",
+     2
     ]
    ]
   },
@@ -6843,5 +6847,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-11-30T14:45:14.456Z"
+ "lastScan": "2026-11-30T15:15:17.375Z"
 }
