@@ -2462,5 +2462,19 @@
   "tmdb": 1281331,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1610407461",
+  "slug": "the-dead",
+  "title": "The Dead",
+  "year": 1987,
+  "watchedDate": "2026-11-30",
+  "published": "Tue, 1 Dec 2026 11:12:31 +1300",
+  "rewatch": false,
+  "rating": 3.5,
+  "liked": true,
+  "tmdb": 39507,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/2/5/1/8/2/25182-the-dead-0-600-0-900-crop.jpg?v=dabfe1b8f8",
+  "review": ""
  }
 ]
