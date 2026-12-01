@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 150,
+   "count": 151,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 150,
+   "count": 151,
    "ranked": true,
-   "updated": "2026-11-30T22:04:01.464Z",
+   "updated": "2026-12-01T16:46:35.180Z",
    "at": "2026-12-01",
    "items": [
     [
@@ -3228,6 +3228,10 @@
     [
      "mercy-2026",
      1
+    ],
+    [
+     "a-talent-for-murder-2026",
+     0
     ]
    ]
   },
@@ -6851,5 +6855,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-01T16:18:55.746Z"
+ "lastScan": "2026-12-01T16:48:57.015Z"
 }
