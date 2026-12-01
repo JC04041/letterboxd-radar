@@ -2218,7 +2218,7 @@
    "count": 100,
    "ranked": true,
    "updated": "2026-11-28T14:36:32.153Z",
-   "at": "2026-11-30",
+   "at": "2026-12-01",
    "items": [
     [
      "goodfellas",
@@ -6594,7 +6594,7 @@
   },
   "official/list/top-250-films-with-the-most-fans": {
    "title": "Top 250 Films with the Most Fans",
-   "at": "2026-11-24",
+   "at": "2026-12-01",
    "items": [
     "interstellar",
     "dead-poets-society",
@@ -6851,5 +6851,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-11-30T23:46:44.061Z"
+ "lastScan": "2026-12-01T00:16:46.285Z"
 }
