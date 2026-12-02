@@ -2183,5 +2183,25 @@
   "rewatch": false,
   "date": "2026-12-01",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-02T01:49:37.262Z",
+  "type": "watch",
+  "slug": "bronson",
+  "title": "Bronson",
+  "year": 2008,
+  "rating": 3.5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-02",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-02T01:49:37.262Z",
+  "type": "rate",
+  "slug": "bronson",
+  "title": "Bronson",
+  "from": 3,
+  "to": 3.5
  }
 ]
