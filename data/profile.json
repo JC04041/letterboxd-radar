@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 151,
+   "count": 152,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 151,
+   "count": 152,
    "ranked": true,
-   "updated": "2026-12-01T16:46:35.180Z",
+   "updated": "2026-12-02T13:59:12.195Z",
    "at": "2026-12-02",
    "items": [
     [
@@ -3232,6 +3232,10 @@
     [
      "a-talent-for-murder-2026",
      0
+    ],
+    [
+     "street-fighter-2026",
+     2
     ]
    ]
   },
@@ -6855,5 +6859,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-02T13:51:27.855Z"
+ "lastScan": "2026-12-02T14:21:29.629Z"
 }
