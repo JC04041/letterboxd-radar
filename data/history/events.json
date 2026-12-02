@@ -2203,5 +2203,17 @@
   "title": "Bronson",
   "from": 3,
   "to": 3.5
+ },
+ {
+  "t": "2026-12-02T13:51:28.168Z",
+  "type": "watch",
+  "slug": "street-fighter-2026",
+  "title": "Street Fighter",
+  "year": 2026,
+  "rating": 2,
+  "liked": false,
+  "rewatch": false,
+  "date": "2026-12-02",
+  "via": "diary"
  }
 ]
