@@ -2235,5 +2235,17 @@
   "title": "Only God Forgives",
   "from": 2,
   "to": 4
+ },
+ {
+  "t": "2026-12-03T19:54:30.301Z",
+  "type": "watch",
+  "slug": "valhalla-rising",
+  "title": "Valhalla Rising",
+  "year": 2009,
+  "rating": 3,
+  "liked": false,
+  "rewatch": false,
+  "date": "2026-12-03",
+  "via": "diary"
  }
 ]
