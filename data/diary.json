@@ -2574,5 +2574,19 @@
   "tmdb": 37861,
   "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/6/5/5/26655-valhalla-rising-0-600-0-900-crop.jpg?v=57249c789f",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1614428109",
+  "slug": "pusher",
+  "title": "Pusher",
+  "year": 1996,
+  "watchedDate": "2026-12-03",
+  "published": "Fri, 4 Dec 2026 13:07:02 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": true,
+  "tmdb": 2061,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/r0/7x/rh/jz/auG6gLxJwl2SkQpnfLqR5WFoqOa-0-600-0-900-crop.jpg?v=60ba7d7d0f",
+  "review": ""
  }
 ]
