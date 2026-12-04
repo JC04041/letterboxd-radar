@@ -2324,5 +2324,17 @@
   "rewatch": false,
   "date": "2026-12-04",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-04T19:58:01.784Z",
+  "type": "watch",
+  "slug": "pusher-iii",
+  "title": "Pusher III",
+  "year": 2005,
+  "rating": 3.5,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-04",
+  "via": "diary"
  }
 ]
