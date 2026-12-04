@@ -2312,5 +2312,17 @@
   "title": "Mission: Impossible – Rogue Nation",
   "from": 4,
   "to": 3.5
+ },
+ {
+  "t": "2026-12-04T03:25:05.443Z",
+  "type": "watch",
+  "slug": "pusher-ii",
+  "title": "Pusher II",
+  "year": 2004,
+  "rating": null,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-04",
+  "via": "diary"
  }
 ]
