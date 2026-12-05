@@ -2630,5 +2630,19 @@
   "tmdb": 614587,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/1/4/8/8/541488-lupin-iii-the-first-0-600-0-900-crop.jpg?v=c45d4bc25a",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1615812634",
+  "slug": "the-treasure-of-the-sierra-madre",
+  "title": "The Treasure of the Sierra Madre",
+  "year": 1948,
+  "watchedDate": "2026-12-04",
+  "published": "Sat, 5 Dec 2026 14:23:23 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": true,
+  "tmdb": 3090,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/8/1/49881-the-treasure-of-the-sierra-madre-0-600-0-900-crop.jpg?v=1f86ef93a1",
+  "review": ""
  }
 ]
