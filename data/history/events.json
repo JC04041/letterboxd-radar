@@ -2360,5 +2360,17 @@
   "rewatch": false,
   "date": "2026-12-04",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-06T00:33:13.340Z",
+  "type": "watch",
+  "slug": "holiday-affair",
+  "title": "Holiday Affair",
+  "year": 1949,
+  "rating": 3,
+  "liked": false,
+  "rewatch": false,
+  "date": "2026-12-05",
+  "via": "diary"
  }
 ]
