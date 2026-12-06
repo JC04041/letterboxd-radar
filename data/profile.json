@@ -92,7 +92,7 @@
   {
    "slug": "favourites-from-every-average-rating",
    "title": "Favourites From Every Average Rating",
-   "count": 5,
+   "count": 25,
    "description": ""
   },
   {
@@ -4594,15 +4594,11 @@
   },
   "favourites-from-every-average-rating": {
    "title": "Favourites From Every Average Rating",
-   "count": 5,
+   "count": 25,
    "ranked": false,
    "updated": "2026-12-06T02:30:00.083Z",
    "at": "2026-12-06",
    "items": [
-    [
-     "you-can-see-everything",
-     4.5
-    ],
     [
      "12-angry-men",
      5
@@ -4618,6 +4614,90 @@
     [
      "heat-1995",
      5
+    ],
+    [
+     "the-last-picture-show",
+     5
+    ],
+    [
+     "la-la-land",
+     5
+    ],
+    [
+     "the-assassination-of-jesse-james-by-the-coward-robert-ford",
+     5
+    ],
+    [
+     "drive-2011",
+     5
+    ],
+    [
+     "once-upon-a-time-in-hollywood",
+     5
+    ],
+    [
+     "heaven-knows-what",
+     5
+    ],
+    [
+     "barefoot-in-the-park",
+     4.5
+    ],
+    [
+     "signs",
+     4.5
+    ],
+    [
+     "somewhere",
+     5
+    ],
+    [
+     "killing-them-softly",
+     4.5
+    ],
+    [
+     "ferrari-2023",
+     4.5
+    ],
+    [
+     "pain-gain",
+     4
+    ],
+    [
+     "the-shrouds",
+     4
+    ],
+    [
+     "observe-and-report",
+     3.5
+    ],
+    [
+     "star-wars-the-last-jedi",
+     3.5
+    ],
+    [
+     "the-host",
+     4
+    ],
+    [
+     "trap-2024",
+     4
+    ],
+    [
+     "resident-evil-afterlife",
+     3.5
+    ],
+    [
+     "killing-season",
+     2.5
+    ],
+    [
+     "megalopolis-2024",
+     3.5
+    ],
+    [
+     "her-private-hell-2026",
+     4
     ]
    ]
   }
@@ -5651,5 +5731,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-06T02:33:21.773Z"
+ "lastScan": "2026-12-06T03:03:22.853Z"
 }
