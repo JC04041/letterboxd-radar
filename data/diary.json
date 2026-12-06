@@ -2658,5 +2658,19 @@
   "tmdb": 24863,
   "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/4/6/7/36467-holiday-affair-0-600-0-900-crop.jpg?v=d791868d30",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1618126619",
+  "slug": "the-philadelphia-story",
+  "title": "The Philadelphia Story",
+  "year": 1940,
+  "watchedDate": "2026-12-06",
+  "published": "Mon, 7 Dec 2026 03:42:27 +1300",
+  "rewatch": true,
+  "rating": 4.5,
+  "liked": true,
+  "tmdb": 981,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/8/8/51188-the-philadelphia-story-0-600-0-900-crop.jpg?v=b0f61f2c05",
+  "review": ""
  }
 ]

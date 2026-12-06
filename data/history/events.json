@@ -2372,5 +2372,25 @@
   "rewatch": false,
   "date": "2026-12-05",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-06T16:32:03.596Z",
+  "type": "watch",
+  "slug": "the-philadelphia-story",
+  "title": "The Philadelphia Story",
+  "year": 1940,
+  "rating": 4.5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-06",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-06T16:32:03.596Z",
+  "type": "rate",
+  "slug": "the-philadelphia-story",
+  "title": "The Philadelphia Story",
+  "from": 4,
+  "to": 4.5
  }
 ]
