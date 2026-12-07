@@ -1,5 +1,5 @@
 {
- "watchedTotal": 2227,
+ "watchedTotal": 2228,
  "recent": [
   "madden-2026",
   "the-further-mis-adventures-of-cliff-booth",
@@ -7,6 +7,7 @@
   "street-fighter-2026",
   "clayface",
   "animals-2026",
+  "whalefall",
   "the-social-reckoning",
   "godzilla-minus-zero",
   "digger-2026",
@@ -71,8 +72,7 @@
   "michael-2026",
   "mother-mary-2026",
   "lee-cronins-the-mummy",
-  "thrash-2026",
-  "outcome"
+  "thrash-2026"
  ],
  "watchlist": [
   "gentle-monster",
@@ -90,15 +90,15 @@
  ],
  "listsIndex": [
   {
-   "slug": "favourites-from-every-average-rating",
-   "title": "Favourites From Every Average Rating",
-   "count": 25,
+   "slug": "2026-ranked",
+   "title": "2026 Ranked",
+   "count": 153,
    "description": ""
   },
   {
-   "slug": "2026-ranked",
-   "title": "2026 Ranked",
-   "count": 152,
+   "slug": "favourites-from-every-average-rating",
+   "title": "Favourites From Every Average Rating",
+   "count": 25,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 152,
+   "count": 153,
    "ranked": true,
-   "updated": "2026-12-05T15:56:18.538Z",
+   "updated": "2026-12-07T16:51:55.570Z",
    "at": "2026-12-07",
    "items": [
     [
@@ -3236,6 +3236,10 @@
     [
      "mercy-2026",
      1
+    ],
+    [
+     "whalefall",
+     2
     ]
    ]
   },
@@ -5731,5 +5735,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-07T16:36:26.119Z"
+ "lastScan": "2026-12-07T17:06:29.084Z"
 }
