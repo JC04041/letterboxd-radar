@@ -2700,5 +2700,19 @@
   "tmdb": 1379537,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/5/8/1/2/1265812-the-gallerist-2026-0-600-0-900-crop.jpg?v=3f27c93939",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1619141034",
+  "slug": "written-on-the-wind",
+  "title": "Written on the Wind",
+  "year": 1956,
+  "watchedDate": "2026-12-07",
+  "published": "Mon, 7 Dec 2026 14:36:51 +1300",
+  "rewatch": false,
+  "rating": 4.5,
+  "liked": true,
+  "tmdb": 69605,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/5/0/9/54509-written-on-the-wind-0-600-0-900-crop.jpg?v=2bb300bc4a",
+  "review": ""
  }
 ]
