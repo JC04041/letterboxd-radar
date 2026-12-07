@@ -1,11 +1,12 @@
 {
- "watchedTotal": 2228,
+ "watchedTotal": 2229,
  "recent": [
   "madden-2026",
   "the-further-mis-adventures-of-cliff-booth",
   "the-mosquito-bowl",
   "street-fighter-2026",
   "clayface",
+  "wildwood-2026",
   "animals-2026",
   "whalefall",
   "the-social-reckoning",
@@ -71,8 +72,7 @@
   "balls-up-2026",
   "michael-2026",
   "mother-mary-2026",
-  "lee-cronins-the-mummy",
-  "thrash-2026"
+  "lee-cronins-the-mummy"
  ],
  "watchlist": [
   "gentle-monster",
@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 153,
+   "count": 154,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 153,
+   "count": 154,
    "ranked": true,
-   "updated": "2026-12-07T16:51:55.570Z",
+   "updated": "2026-12-07T18:48:06.539Z",
    "at": "2026-12-07",
    "items": [
     [
@@ -3118,6 +3118,10 @@
      2
     ],
     [
+     "whalefall",
+     2
+    ],
+    [
      "michael-2026",
      2
     ],
@@ -3238,8 +3242,8 @@
      1
     ],
     [
-     "whalefall",
-     2
+     "wildwood-2026",
+     0
     ]
    ]
   },
@@ -5735,5 +5739,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-07T18:36:35.683Z"
+ "lastScan": "2026-12-07T19:06:38.023Z"
 }
