@@ -34,6 +34,7 @@
   "ink-2026",
   "the-dog-stars",
   "mutiny-2026",
+  "coyote-vs-acme",
   "dont-say-good-luck",
   "tony-2026",
   "the-end-of-oak-street",
@@ -41,7 +42,6 @@
   "soulm8te",
   "the-devils-mouth",
   "spider-man-brand-new-day",
-  "coyote-vs-acme",
   "the-dink",
   "the-odyssey-2026",
   "evil-dead-burn",
@@ -4702,7 +4702,7 @@
    ]
   }
  },
- "lastFull": "2026-12-07T08:04:56.583Z",
+ "lastFull": "2026-12-07T14:05:25.701Z",
  "canon": {
   "dave/list/official-top-250-narrative-feature-films": {
    "title": "dave/list/official-top-250-narrative-feature-films",
@@ -5731,5 +5731,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-07T13:35:23.747Z"
+ "lastScan": "2026-12-07T14:05:25.701Z"
 }
