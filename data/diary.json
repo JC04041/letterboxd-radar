@@ -2742,5 +2742,19 @@
   "tmdb": 791523,
   "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1620748055",
+  "slug": "too-late-blues",
+  "title": "Too Late Blues",
+  "year": 1961,
+  "watchedDate": "2026-12-08",
+  "published": "Tue, 8 Dec 2026 15:46:03 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": true,
+  "tmdb": 75752,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/2/1/1/62211-too-late-blues-0-600-0-900-crop.jpg?v=df5647bdd4",
+  "review": ""
  }
 ]
