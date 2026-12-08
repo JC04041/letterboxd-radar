@@ -1,8 +1,9 @@
 {
- "watchedTotal": 2230,
+ "watchedTotal": 2231,
  "recent": [
   "madden-2026",
   "the-further-mis-adventures-of-cliff-booth",
+  "how-to-rob-a-bank-2026",
   "the-mosquito-bowl",
   "street-fighter-2026",
   "clayface",
@@ -71,8 +72,7 @@
   "the-sheep-detectives",
   "balls-up-2026",
   "michael-2026",
-  "mother-mary-2026",
-  "lee-cronins-the-mummy"
+  "mother-mary-2026"
  ],
  "watchlist": [
   "gentle-monster",
@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 154,
+   "count": 155,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 154,
+   "count": 155,
    "ranked": true,
-   "updated": "2026-12-07T18:48:06.539Z",
+   "updated": "2026-12-08T13:07:00.949Z",
    "at": "2026-12-08",
    "items": [
     [
@@ -3196,6 +3196,10 @@
     [
      "outcome",
      1.5
+    ],
+    [
+     "how-to-rob-a-bank-2026",
+     1
     ],
     [
      "slanted",
@@ -5739,5 +5743,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-08T12:38:49.209Z"
+ "lastScan": "2026-12-08T13:08:51.929Z"
 }
