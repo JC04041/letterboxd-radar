@@ -1,5 +1,5 @@
 {
- "watchedTotal": 2231,
+ "watchedTotal": 2232,
  "recent": [
   "madden-2026",
   "the-further-mis-adventures-of-cliff-booth",
@@ -9,6 +9,7 @@
   "clayface",
   "wildwood-2026",
   "animals-2026",
+  "other-mommy",
   "whalefall",
   "the-social-reckoning",
   "godzilla-minus-zero",
@@ -71,8 +72,7 @@
   "apex-2026",
   "the-sheep-detectives",
   "balls-up-2026",
-  "michael-2026",
-  "mother-mary-2026"
+  "michael-2026"
  ],
  "watchlist": [
   "gentle-monster",
@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 155,
+   "count": 156,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 155,
+   "count": 156,
    "ranked": true,
-   "updated": "2026-12-08T13:07:00.949Z",
+   "updated": "2026-12-08T19:48:06.347Z",
    "at": "2026-12-08",
    "items": [
     [
@@ -3212,6 +3212,10 @@
     [
      "this-is-not-a-test-2025",
      1.5
+    ],
+    [
+     "other-mommy",
+     1
     ],
     [
      "mutiny-2026",
@@ -4714,7 +4718,7 @@
    ]
   }
  },
- "lastFull": "2026-12-08T14:08:59.874Z",
+ "lastFull": "2026-12-08T20:10:16.644Z",
  "canon": {
   "dave/list/official-top-250-narrative-feature-films": {
    "title": "dave/list/official-top-250-narrative-feature-films",
@@ -5743,5 +5747,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-08T19:40:14.894Z"
+ "lastScan": "2026-12-08T20:10:16.644Z"
 }
