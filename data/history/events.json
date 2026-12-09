@@ -2488,5 +2488,13 @@
   "rewatch": false,
   "date": "2026-12-08",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-09T00:10:42.956Z",
+  "type": "rate",
+  "slug": "the-texas-chain-saw-massacre",
+  "title": "The Texas Chain Saw Massacre",
+  "from": 4,
+  "to": 3
  }
 ]
