@@ -2508,5 +2508,17 @@
   "rewatch": false,
   "date": "2026-12-09",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-10T01:44:48.548Z",
+  "type": "watch",
+  "slug": "lawrence-of-arabia",
+  "title": "Lawrence of Arabia",
+  "year": 1962,
+  "rating": null,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-10",
+  "via": "diary"
  }
 ]
