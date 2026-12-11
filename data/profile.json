@@ -92,7 +92,7 @@
   {
    "slug": "2026-ranked",
    "title": "2026 Ranked",
-   "count": 157,
+   "count": 159,
    "description": ""
   },
   {
@@ -2624,9 +2624,9 @@
   },
   "2026-ranked": {
    "title": "2026 Ranked",
-   "count": 157,
+   "count": 159,
    "ranked": true,
-   "updated": "2026-12-09T16:12:05.598Z",
+   "updated": "2026-12-11T19:24:12.591Z",
    "at": "2026-12-11",
    "items": [
     [
@@ -3256,6 +3256,14 @@
     [
      "miss-you-love-you",
      3
+    ],
+    [
+     "behemoth-2026",
+     0
+    ],
+    [
+     "chronovisor",
+     0
     ]
    ]
   },
@@ -5751,5 +5759,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-11T19:20:30.315Z"
+ "lastScan": "2026-12-11T19:50:32.844Z"
 }
