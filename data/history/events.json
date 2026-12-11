@@ -2550,5 +2550,22 @@
   "rewatch": false,
   "date": "2026-12-11",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-11T19:20:30.900Z",
+  "type": "watch",
+  "slug": "chronovisor",
+  "title": "Chronovisor",
+  "year": 2026,
+  "rating": null,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-11",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-11T19:20:32.001Z",
+  "type": "wl-",
+  "slug": "chronovisor"
  }
 ]
