@@ -2538,5 +2538,17 @@
   "rewatch": false,
   "date": "2026-12-10",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-11T03:18:27.128Z",
+  "type": "watch",
+  "slug": "blue-velvet",
+  "title": "Blue Velvet",
+  "year": 1986,
+  "rating": 4.5,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-11",
+  "via": "diary"
  }
 ]
