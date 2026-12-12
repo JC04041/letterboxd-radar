@@ -2567,5 +2567,17 @@
   "t": "2026-12-11T19:20:32.001Z",
   "type": "wl-",
   "slug": "chronovisor"
+ },
+ {
+  "t": "2026-12-12T04:21:15.929Z",
+  "type": "watch",
+  "slug": "spartacus",
+  "title": "Spartacus",
+  "year": 1960,
+  "rating": 4,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-12",
+  "via": "diary"
  }
 ]

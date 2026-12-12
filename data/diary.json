@@ -2854,5 +2854,19 @@
   "tmdb": 1599181,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1626270327",
+  "slug": "spartacus",
+  "title": "Spartacus",
+  "year": 1960,
+  "watchedDate": "2026-12-12",
+  "published": "Sat, 12 Dec 2026 17:07:06 +1300",
+  "rewatch": false,
+  "rating": 4,
+  "liked": true,
+  "tmdb": 967,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/9/6/51196-spartacus-0-600-0-900-crop.jpg?v=81703ce87a",
+  "review": ""
  }
 ]
