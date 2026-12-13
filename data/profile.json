@@ -96,12 +96,6 @@
    "description": ""
   },
   {
-   "slug": "favourites-from-every-average-rating",
-   "title": "Favourites From Every Average Rating",
-   "count": 25,
-   "description": ""
-  },
-  {
    "slug": "nicholas-winding-refn-ranked",
    "title": "Nicholas Winding Refn Ranked",
    "count": 11,
@@ -160,6 +154,12 @@
    "title": "Richard Linklater Ranked",
    "count": 15,
    "description": ""
+  },
+  {
+   "slug": "quick-easy-movies-worth-a-watch",
+   "title": "Quick/Easy Movies Worth A Watch",
+   "count": 151,
+   "description": "Max 1H 45"
   }
  ],
  "top100": {
@@ -2627,7 +2627,7 @@
    "count": 159,
    "ranked": true,
    "updated": "2026-12-11T19:24:12.591Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "you-can-see-everything",
@@ -3251,7 +3251,7 @@
     ],
     [
      "wildwood-2026",
-     0
+     3
     ],
     [
      "miss-you-love-you",
@@ -3263,7 +3263,7 @@
     ],
     [
      "chronovisor",
-     0
+     4
     ]
    ]
   },
@@ -3272,7 +3272,7 @@
    "count": 1,
    "ranked": true,
    "updated": "2026-09-09T22:21:19.759Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "company-2026",
@@ -3285,7 +3285,7 @@
    "count": 23,
    "ranked": false,
    "updated": "2026-08-12T15:22:36.085Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "collateral",
@@ -3386,7 +3386,7 @@
    "count": 13,
    "ranked": true,
    "updated": "2026-07-22T12:30:58.399Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "inception",
@@ -3447,7 +3447,7 @@
    "count": 31,
    "ranked": true,
    "updated": "2026-06-10T22:04:23.746Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "the-fabelmans",
@@ -3580,7 +3580,7 @@
    "count": 15,
    "ranked": true,
    "updated": "2026-05-08T20:32:58.966Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "dazed-and-confused",
@@ -3649,7 +3649,7 @@
    "count": 82,
    "ranked": true,
    "updated": "2026-11-05T20:06:06.727Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "oppenheimer-2023",
@@ -3986,7 +3986,7 @@
    "count": 12,
    "ranked": true,
    "updated": "2026-11-25T23:25:57.487Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "the-social-network",
@@ -4043,7 +4043,7 @@
    "count": 130,
    "ranked": true,
    "updated": "2026-11-23T00:05:53.041Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "dune-part-two",
@@ -4572,7 +4572,7 @@
    "count": 11,
    "ranked": true,
    "updated": "2026-12-04T19:30:07.848Z",
-   "at": "2026-12-12",
+   "at": "2026-12-13",
    "items": [
     [
      "drive-2011",
@@ -4620,117 +4620,621 @@
     ]
    ]
   },
-  "favourites-from-every-average-rating": {
-   "title": "Favourites From Every Average Rating",
-   "count": 25,
+  "quick-easy-movies-worth-a-watch": {
+   "title": "Quick/Easy Movies Worth A Watch",
+   "count": 151,
    "ranked": false,
-   "updated": "2026-12-06T02:30:00.083Z",
-   "at": "2026-12-12",
+   "updated": "2026-03-31T23:49:56.952Z",
+   "at": "2026-12-13",
    "items": [
     [
-     "12-angry-men",
+     "rap-world",
+     4
+    ],
+    [
+     "batman-mask-of-the-phantasm",
+     4
+    ],
+    [
+     "justice-league-doom",
+     4
+    ],
+    [
+     "batman-gotham-by-gaslight",
+     3.5
+    ],
+    [
+     "before-sunset",
+     4.5
+    ],
+    [
+     "ms-45",
+     4
+    ],
+    [
+     "hollywood-shuffle",
+     4.5
+    ],
+    [
+     "the-blair-witch-project",
+     4
+    ],
+    [
+     "rope",
+     3.5
+    ],
+    [
+     "phone-booth",
+     4
+    ],
+    [
+     "the-killing",
+     4
+    ],
+    [
+     "cloverfield",
+     4.5
+    ],
+    [
+     "jackass-35",
+     4
+    ],
+    [
+     "cry-baby",
+     4
+    ],
+    [
+     "the-evil-dead",
+     4.5
+    ],
+    [
+     "locke",
+     4.5
+    ],
+    [
+     "jackass-the-movie",
      5
     ],
     [
-     "goodfellas",
+     "red-eye",
+     4
+    ],
+    [
+     "the-babysitter-2017",
+     4
+    ],
+    [
+     "pariah",
+     4.5
+    ],
+    [
+     "on-the-count-of-three",
+     4
+    ],
+    [
+     "frances-ha",
+     4
+    ],
+    [
+     "never-goin-back",
+     3
+    ],
+    [
+     "harold-kumar-go-to-white-castle",
+     3
+    ],
+    [
+     "hot-rod",
+     3.5
+    ],
+    [
+     "videodrome",
+     4
+    ],
+    [
+     "grave-of-the-fireflies",
+     4.5
+    ],
+    [
+     "dont-breathe-2016",
+     4
+    ],
+    [
+     "the-guilty-2021",
+     4
+    ],
+    [
+     "stand-by-me",
+     4.5
+    ],
+    [
+     "palm-springs-2020",
+     4.5
+    ],
+    [
+     "united-2011",
+     4
+    ],
+    [
+     "angel-face",
+     4
+    ],
+    [
+     "the-outsiders",
+     4
+    ],
+    [
+     "assault-on-precinct-13",
+     3.5
+    ],
+    [
+     "evil-dead",
+     3.5
+    ],
+    [
+     "a-nightmare-on-elm-street",
      5
     ],
     [
-     "one-flew-over-the-cuckoos-nest",
+     "clerks",
      5
     ],
     [
-     "heat-1995",
+     "thank-you-for-smoking",
+     3.5
+    ],
+    [
+     "his-girl-friday",
+     4
+    ],
+    [
+     "jackass-number-two",
+     4.5
+    ],
+    [
+     "the-night-of-the-hunter",
+     4
+    ],
+    [
+     "they-live",
+     3.5
+    ],
+    [
+     "rushmore",
+     4
+    ],
+    [
+     "source-code",
+     4
+    ],
+    [
+     "easy-a",
+     3.5
+    ],
+    [
+     "the-hunted-2003",
+     4
+    ],
+    [
+     "whats-up-doc-1972",
+     3.5
+    ],
+    [
+     "the-warriors",
+     4
+    ],
+    [
+     "out-of-the-blue",
+     4
+    ],
+    [
+     "shattered-glass",
+     4
+    ],
+    [
+     "sometimes-i-think-about-dying-2023",
+     4.5
+    ],
+    [
+     "badlands",
+     4.5
+    ],
+    [
+     "days-of-heaven",
      5
     ],
     [
-     "the-last-picture-show",
-     5
+     "jackass-3d",
+     4
     ],
     [
-     "la-la-land",
-     5
+     "lady-bird",
+     4.5
     ],
     [
-     "the-assassination-of-jesse-james-by-the-coward-robert-ford",
-     5
+     "easy-rider",
+     3.5
     ],
     [
-     "drive-2011",
-     5
+     "green-room",
+     3.5
     ],
     [
-     "once-upon-a-time-in-hollywood",
-     5
+     "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb",
+     3.5
+    ],
+    [
+     "ready-or-not-2019",
+     4
+    ],
+    [
+     "nowhere-special",
+     4.5
+    ],
+    [
+     "the-fallout",
+     4
+    ],
+    [
+     "a-history-of-violence",
+     3.5
+    ],
+    [
+     "watcher",
+     3.5
+    ],
+    [
+     "after-yang",
+     4.5
+    ],
+    [
+     "jackass-forever",
+     4.5
+    ],
+    [
+     "short-term-12-2013",
+     4.5
+    ],
+    [
+     "punch-drunk-love",
+     4.5
+    ],
+    [
+     "the-fly-1986",
+     4.5
+    ],
+    [
+     "the-defiant-ones",
+     3.5
+    ],
+    [
+     "sanctuary-2022",
+     4.5
+    ],
+    [
+     "juno",
+     4
+    ],
+    [
+     "evil-dead-rise",
+     4
+    ],
+    [
+     "wag-the-dog",
+     4
+    ],
+    [
+     "the-lady-eve",
+     4.5
     ],
     [
      "heaven-knows-what",
      5
     ],
     [
-     "barefoot-in-the-park",
-     4.5
+     "companion-2025",
+     4
     ],
     [
-     "signs",
-     4.5
+     "apollo-10-a-space-age-childhood",
+     4
     ],
     [
      "somewhere",
      5
     ],
     [
-     "killing-them-softly",
-     4.5
-    ],
-    [
-     "ferrari-2023",
-     4.5
-    ],
-    [
-     "pain-gain",
+     "the-bucket-list",
      4
     ],
     [
-     "the-shrouds",
+     "four-lions",
      4
     ],
     [
-     "observe-and-report",
+     "after-hours",
+     5
+    ],
+    [
+     "rush-hour",
+     4
+    ],
+    [
+     "neighbors-2014",
      3.5
     ],
     [
-     "star-wars-the-last-jedi",
+     "12-angry-men",
+     5
+    ],
+    [
+     "thelma-2024",
+     4
+    ],
+    [
+     "marvins-room",
+     4
+    ],
+    [
+     "the-breakfast-club",
+     5
+    ],
+    [
+     "carrie-1976",
+     5
+    ],
+    [
+     "fargo",
+     4.5
+    ],
+    [
+     "stoker",
+     4
+    ],
+    [
+     "the-princess-bride",
+     4
+    ],
+    [
+     "bernie-2011",
+     4
+    ],
+    [
+     "the-kid-detective",
+     3
+    ],
+    [
+     "the-rocky-horror-picture-show",
+     4.5
+    ],
+    [
+     "reservoir-dogs",
+     4
+    ],
+    [
+     "lurker-2025",
+     4
+    ],
+    [
+     "birth-2004",
+     4
+    ],
+    [
+     "eastern-promises",
      3.5
     ],
     [
-     "the-host",
+     "night-moves",
+     4.5
+    ],
+    [
+     "i-saw-the-tv-glow",
      4
+    ],
+    [
+     "a-scanner-darkly",
+     4
+    ],
+    [
+     "arbitrage",
+     3.5
+    ],
+    [
+     "rocky-iii",
+     4.5
+    ],
+    [
+     "game-night",
+     4.5
+    ],
+    [
+     "50-50",
+     4
+    ],
+    [
+     "the-grand-budapest-hotel",
+     4.5
+    ],
+    [
+     "drive-2011",
+     5
+    ],
+    [
+     "groundhog-day",
+     4.5
+    ],
+    [
+     "never-rarely-sometimes-always",
+     4.5
+    ],
+    [
+     "strangers-on-a-train",
+     4.5
+    ],
+    [
+     "before-sunrise",
+     4
+    ],
+    [
+     "aftersun",
+     4
+    ],
+    [
+     "paper-moon",
+     5
+    ],
+    [
+     "blockers",
+     4
+    ],
+    [
+     "drugstore-cowboy",
+     4.5
+    ],
+    [
+     "casablanca",
+     5
+    ],
+    [
+     "train-dreams",
+     4.5
+    ],
+    [
+     "bringing-up-baby",
+     4
+    ],
+    [
+     "kiss-kiss-bang-bang-2005",
+     4
+    ],
+    [
+     "the-crow",
+     4
+    ],
+    [
+     "dazed-and-confused",
+     5
+    ],
+    [
+     "hard-eight",
+     4.5
+    ],
+    [
+     "shame-2011",
+     5
+    ],
+    [
+     "hell-or-high-water",
+     4
+    ],
+    [
+     "little-miss-sunshine",
+     5
+    ],
+    [
+     "requiem-for-a-dream",
+     5
+    ],
+    [
+     "good-time",
+     4
+    ],
+    [
+     "ferris-buellers-day-off",
+     4
+    ],
+    [
+     "the-dead-zone",
+     4
+    ],
+    [
+     "possessor",
+     4.5
+    ],
+    [
+     "election",
+     4.5
+    ],
+    [
+     "its-whats-inside",
+     4
+    ],
+    [
+     "analyze-this",
+     4
+    ],
+    [
+     "snatch",
+     4
+    ],
+    [
+     "singin-in-the-rain",
+     4.5
+    ],
+    [
+     "the-last-detail",
+     3.5
+    ],
+    [
+     "his-three-daughters",
+     4
+    ],
+    [
+     "columbus-2017",
+     4.5
+    ],
+    [
+     "the-french-connection",
+     4.5
+    ],
+    [
+     "love-lies-bleeding-2024",
+     4
+    ],
+    [
+     "mysterious-skin",
+     4
+    ],
+    [
+     "dial-m-for-murder",
+     4.5
     ],
     [
      "trap-2024",
      4
     ],
     [
-     "resident-evil-afterlife",
-     3.5
-    ],
-    [
-     "killing-season",
-     2.5
-    ],
-    [
-     "megalopolis-2024",
-     3.5
-    ],
-    [
-     "her-private-hell-2026",
+     "beverly-hills-cop",
      4
+    ],
+    [
+     "inside-llewyn-davis",
+     4.5
+    ],
+    [
+     "the-edge-of-seventeen",
+     4
+    ],
+    [
+     "mikey-and-nicky",
+     4.5
+    ],
+    [
+     "barefoot-in-the-park",
+     4.5
+    ],
+    [
+     "to-die-for",
+     4
+    ],
+    [
+     "the-graduate",
+     4.5
     ]
    ]
   }
  },
- "lastFull": "2026-12-12T20:23:26.489Z",
+ "lastFull": "2026-12-13T02:24:38.875Z",
  "canon": {
   "dave/list/official-top-250-narrative-feature-films": {
    "title": "dave/list/official-top-250-narrative-feature-films",
@@ -5759,5 +6263,5 @@
  },
  "firstScan": "2026-09-28T01:09:18.395Z",
  "username": "josephcurrid",
- "lastScan": "2026-12-13T01:54:37.001Z"
+ "lastScan": "2026-12-13T02:24:38.875Z"
 }
