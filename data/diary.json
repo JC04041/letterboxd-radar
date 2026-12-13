@@ -2882,5 +2882,19 @@
   "tmdb": 404,
   "poster": "https://a.ltrbxd.com/resized/sm/upload/ok/r9/j1/ng/qtgCyKmvxdq8tCozWjwPDcJzUMh-0-600-0-900-crop.jpg?v=7bcc39c23c",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1627854738",
+  "slug": "wild-at-heart",
+  "title": "Wild at Heart",
+  "year": 1990,
+  "watchedDate": "2026-12-13",
+  "published": "Sun, 13 Dec 2026 16:14:11 +1300",
+  "rewatch": false,
+  "rating": 4,
+  "liked": true,
+  "tmdb": 483,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/bi/3h/zv/k4/5Lu9HbcGBxjm4R1KNthmqaD5VRT-0-600-0-900-crop.jpg?v=36a83d1697",
+  "review": ""
  }
 ]
