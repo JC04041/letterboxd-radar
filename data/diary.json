@@ -2924,5 +2924,19 @@
   "tmdb": 985,
   "poster": "https://a.ltrbxd.com/resized/sm/upload/cw/7x/ig/m6/l8oAmU5swopsyWzTHpZtAK15Mrc-0-600-0-900-crop.jpg?v=c9fb159d8f",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1629816306",
+  "slug": "badlands",
+  "title": "Badlands",
+  "year": 1973,
+  "watchedDate": "2026-12-14",
+  "published": "Mon, 14 Dec 2026 17:09:09 +1300",
+  "rewatch": true,
+  "rating": 5,
+  "liked": true,
+  "tmdb": 3133,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/4/4/49844-badlands-0-600-0-900-crop.jpg?v=d57e83e76f",
+  "review": ""
  }
 ]

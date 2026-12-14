@@ -2627,5 +2627,25 @@
   "rewatch": false,
   "date": "2026-12-14",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-14T04:27:57.998Z",
+  "type": "watch",
+  "slug": "badlands",
+  "title": "Badlands",
+  "year": 1973,
+  "rating": 5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-14",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-14T04:27:57.998Z",
+  "type": "rate",
+  "slug": "badlands",
+  "title": "Badlands",
+  "from": 4.5,
+  "to": 5
  }
 ]
