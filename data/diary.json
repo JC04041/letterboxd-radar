@@ -2910,5 +2910,19 @@
   "tmdb": 802,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/5/0/51350-lolita-0-600-0-900-crop.jpg?v=674373a926",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1629561042",
+  "slug": "eraserhead",
+  "title": "Eraserhead",
+  "year": 1977,
+  "watchedDate": "2026-12-14",
+  "published": "Mon, 14 Dec 2026 14:10:00 +1300",
+  "rewatch": false,
+  "rating": 3.5,
+  "liked": false,
+  "tmdb": 985,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/cw/7x/ig/m6/l8oAmU5swopsyWzTHpZtAK15Mrc-0-600-0-900-crop.jpg?v=c9fb159d8f",
+  "review": ""
  }
 ]
