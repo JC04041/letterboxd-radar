@@ -2938,5 +2938,19 @@
   "tmdb": 3133,
   "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/4/4/49844-badlands-0-600-0-900-crop.jpg?v=d57e83e76f",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1630494344",
+  "slug": "dune-2021",
+  "title": "Dune",
+  "year": 2021,
+  "watchedDate": "2026-12-14",
+  "published": "Tue, 15 Dec 2026 06:27:04 +1300",
+  "rewatch": true,
+  "rating": 5,
+  "liked": true,
+  "tmdb": 438631,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
+  "review": ""
  }
 ]

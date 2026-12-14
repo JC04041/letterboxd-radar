@@ -2647,5 +2647,17 @@
   "title": "Badlands",
   "from": 4.5,
   "to": 5
+ },
+ {
+  "t": "2026-12-14T17:29:02.493Z",
+  "type": "watch",
+  "slug": "dune-2021",
+  "title": "Dune",
+  "year": 2021,
+  "rating": 5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-14",
+  "via": "diary"
  }
 ]
