@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-08T01:37:12.982Z",
-  "mode": "auto",
-  "jobs": {},
-  "blocked": 0,
-  "notes": [],
-  "full": false,
-  "pending": {},
-  "seconds": 3,
-  "http": {
-   "requests": 5,
-   "ok": 5,
-   "notFound": 0,
-   "challenged": 0,
-   "errors": 0,
-   "bytes": 903175
-  },
-  "found": 2077,
-  "total": 2229
- },
- {
   "t": "2026-12-08T02:07:13.913Z",
   "mode": "auto",
   "jobs": {},
@@ -6079,6 +6059,26 @@
    "challenged": 0,
    "errors": 0,
    "bytes": 901041
+  },
+  "found": 2090,
+  "total": 2242
+ },
+ {
+  "t": "2026-12-14T02:27:49.116Z",
+  "mode": "auto",
+  "jobs": {},
+  "blocked": 0,
+  "notes": [],
+  "full": true,
+  "pending": {},
+  "seconds": 10,
+  "http": {
+   "requests": 19,
+   "ok": 19,
+   "notFound": 0,
+   "challenged": 0,
+   "errors": 0,
+   "bytes": 3422155
   },
   "found": 2090,
   "total": 2242
