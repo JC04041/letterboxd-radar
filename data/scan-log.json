@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-12-10T22:47:31.874Z",
-  "mode": "auto",
-  "jobs": {},
-  "blocked": 0,
-  "notes": [],
-  "full": false,
-  "pending": {},
-  "seconds": 3,
-  "http": {
-   "requests": 5,
-   "ok": 5,
-   "notFound": 0,
-   "challenged": 0,
-   "errors": 0,
-   "bytes": 905060
-  },
-  "found": 2082,
-  "total": 2234
- },
- {
   "t": "2026-12-10T23:17:33.189Z",
   "mode": "auto",
   "jobs": {
@@ -6130,6 +6110,27 @@
  },
  {
   "t": "2026-12-16T23:36:46.217Z",
+  "mode": "auto",
+  "jobs": {},
+  "blocked": 0,
+  "notes": [
+   "fatal: Cloudflare challenge for https://letterboxd.com/josephcurrid/films/"
+  ],
+  "full": true,
+  "seconds": 1,
+  "http": {
+   "requests": 2,
+   "ok": 1,
+   "notFound": 0,
+   "challenged": 1,
+   "errors": 0,
+   "bytes": 29486
+  },
+  "found": 2095,
+  "total": 2242
+ },
+ {
+  "t": "2026-12-17T00:06:48.488Z",
   "mode": "auto",
   "jobs": {},
   "blocked": 0,
