@@ -3078,5 +3078,19 @@
   "tmdb": 1765072,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1636346784",
+  "slug": "lost-highway",
+  "title": "Lost Highway",
+  "year": 1997,
+  "watchedDate": "2026-12-17",
+  "published": "Fri, 18 Dec 2026 14:46:37 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": false,
+  "tmdb": 638,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/8/6/51486-lost-highway-0-600-0-900-crop.jpg?v=884a0bec14",
+  "review": ""
  }
 ]
