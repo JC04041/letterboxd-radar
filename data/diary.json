@@ -3134,5 +3134,19 @@
   "tmdb": 345,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-600-0-900-crop.jpg?v=7010402aeb",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1640054282",
+  "slug": "trouble-in-paradise",
+  "title": "Trouble in Paradise",
+  "year": 1932,
+  "watchedDate": "2026-12-19",
+  "published": "Sun, 20 Dec 2026 10:13:42 +1300",
+  "rewatch": false,
+  "rating": 3.5,
+  "liked": true,
+  "tmdb": 195,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/gf/gm/ja/jl/ryD4JeSYCix4rEfpmQRM8rJXSFm-0-600-0-900-crop.jpg?v=f8c9f99db9",
+  "review": ""
  }
 ]
