@@ -2827,5 +2827,17 @@
   "rewatch": false,
   "date": "2026-12-19",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-19T23:26:39.386Z",
+  "type": "watch",
+  "slug": "days-of-heaven",
+  "title": "Days of Heaven",
+  "year": 1978,
+  "rating": 5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-19",
+  "via": "diary"
  }
 ]
