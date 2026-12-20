@@ -2839,5 +2839,17 @@
   "rewatch": true,
   "date": "2026-12-19",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-20T04:58:05.125Z",
+  "type": "watch",
+  "slug": "inland-empire",
+  "title": "Inland Empire",
+  "year": 2006,
+  "rating": 3.5,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-20",
+  "via": "diary"
  }
 ]
