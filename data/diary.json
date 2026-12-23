@@ -3288,5 +3288,19 @@
   "tmdb": 1585,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1648554000",
+  "slug": "fargo",
+  "title": "Fargo",
+  "year": 1996,
+  "watchedDate": "2026-12-23",
+  "published": "Thu, 24 Dec 2026 03:45:49 +1300",
+  "rewatch": true,
+  "rating": 5,
+  "liked": true,
+  "tmdb": 275,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/1/51781-fargo-0-600-0-900-crop.jpg?v=44835e3b35",
+  "review": ""
  }
 ]

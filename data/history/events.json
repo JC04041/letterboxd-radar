@@ -2947,5 +2947,25 @@
   "rewatch": false,
   "date": "2026-12-23",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-23T15:15:31.710Z",
+  "type": "watch",
+  "slug": "fargo",
+  "title": "Fargo",
+  "year": 1996,
+  "rating": 5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-23",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-23T15:15:31.710Z",
+  "type": "rate",
+  "slug": "fargo",
+  "title": "Fargo",
+  "from": 4.5,
+  "to": 5
  }
 ]
