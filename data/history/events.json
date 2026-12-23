@@ -2935,5 +2935,17 @@
   "rewatch": false,
   "date": "2026-12-22",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-23T08:14:04.468Z",
+  "type": "watch",
+  "slug": "its-a-wonderful-life",
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "rating": null,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-23",
+  "via": "diary"
  }
 ]
