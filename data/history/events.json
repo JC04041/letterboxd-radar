@@ -2967,5 +2967,17 @@
   "title": "Fargo",
   "from": 4.5,
   "to": 5
+ },
+ {
+  "t": "2026-12-24T08:49:52.690Z",
+  "type": "watch",
+  "slug": "scarface-1983",
+  "title": "Scarface",
+  "year": 1983,
+  "rating": 4,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-24",
+  "via": "diary"
  }
 ]

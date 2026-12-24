@@ -3302,5 +3302,19 @@
   "tmdb": 275,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/1/51781-fargo-0-600-0-900-crop.jpg?v=44835e3b35",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1650548235",
+  "slug": "scarface-1983",
+  "title": "Scarface",
+  "year": 1983,
+  "watchedDate": "2026-12-24",
+  "published": "Thu, 24 Dec 2026 21:41:59 +1300",
+  "rewatch": false,
+  "rating": 4,
+  "liked": true,
+  "tmdb": 111,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/3/9/51939-scarface-0-600-0-900-crop.jpg?v=e64e66a6b8",
+  "review": ""
  }
 ]
