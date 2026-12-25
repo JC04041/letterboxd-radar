@@ -2991,5 +2991,17 @@
   "rewatch": false,
   "date": "2026-12-24",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-25T06:24:57.159Z",
+  "type": "watch",
+  "slug": "the-assassination-of-jesse-james-by-the-coward-robert-ford",
+  "title": "The Assassination of Jesse James by the Coward Robert Ford",
+  "year": 2007,
+  "rating": 5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-25",
+  "via": "diary"
  }
 ]
