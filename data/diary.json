@@ -3316,5 +3316,19 @@
   "tmdb": 111,
   "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/3/9/51939-scarface-0-600-0-900-crop.jpg?v=e64e66a6b8",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1652282509",
+  "slug": "escape-from-alcatraz",
+  "title": "Escape from Alcatraz",
+  "year": 1979,
+  "watchedDate": "2026-12-24",
+  "published": "Fri, 25 Dec 2026 14:46:16 +1300",
+  "rewatch": false,
+  "rating": 3.5,
+  "liked": true,
+  "tmdb": 10734,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/9/4/4/45944-escape-from-alcatraz-0-600-0-900-crop.jpg?v=a497264a39",
+  "review": ""
  }
 ]
