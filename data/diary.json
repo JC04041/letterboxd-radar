@@ -3358,5 +3358,33 @@
   "tmdb": 11697,
   "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/0/5/7/45057-the-man-who-shot-liberty-valance-0-600-0-900-crop.jpg?v=23b5d611bf",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1658080992",
+  "slug": "pillow-talk",
+  "title": "Pillow Talk",
+  "year": 1959,
+  "watchedDate": "2026-12-26",
+  "published": "Sun, 27 Dec 2026 20:01:17 +1300",
+  "rewatch": false,
+  "rating": 4,
+  "liked": true,
+  "tmdb": 4952,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/4/6/49046-pillow-talk-0-600-0-900-crop.jpg?v=d1df66d322",
+  "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1658082300",
+  "slug": "her-private-hell-2026",
+  "title": "Her Private Hell",
+  "year": 2026,
+  "watchedDate": "2026-12-27",
+  "published": "Sun, 27 Dec 2026 20:02:14 +1300",
+  "rewatch": true,
+  "rating": 4.5,
+  "liked": true,
+  "tmdb": 1469342,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/4/6/0/5/7/1346057-her-private-hell-2026-0-600-0-900-crop.jpg?v=83981a64b3",
+  "review": ""
  }
 ]

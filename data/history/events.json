@@ -3015,5 +3015,37 @@
   "rewatch": false,
   "date": "2026-12-26",
   "via": "diary"
+ },
+ {
+  "t": "2026-12-27T07:06:48.881Z",
+  "type": "watch",
+  "slug": "pillow-talk",
+  "title": "Pillow Talk",
+  "year": 1959,
+  "rating": 4,
+  "liked": true,
+  "rewatch": false,
+  "date": "2026-12-26",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-27T07:06:48.881Z",
+  "type": "watch",
+  "slug": "her-private-hell-2026",
+  "title": "Her Private Hell",
+  "year": 2026,
+  "rating": 4.5,
+  "liked": true,
+  "rewatch": true,
+  "date": "2026-12-27",
+  "via": "diary"
+ },
+ {
+  "t": "2026-12-27T07:06:48.881Z",
+  "type": "rate",
+  "slug": "her-private-hell-2026",
+  "title": "Her Private Hell",
+  "from": 4,
+  "to": 4.5
  }
 ]
