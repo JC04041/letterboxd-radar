@@ -3386,5 +3386,19 @@
   "tmdb": 1469342,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/4/6/0/5/7/1346057-her-private-hell-2026-0-600-0-900-crop.jpg?v=83981a64b3",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1661002320",
+  "slug": "faces-1968",
+  "title": "Faces",
+  "year": 1968,
+  "watchedDate": "2026-12-28",
+  "published": "Mon, 28 Dec 2026 22:10:28 +1300",
+  "rewatch": false,
+  "rating": 4,
+  "liked": true,
+  "tmdb": 753,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/9/9/51399-faces-0-600-0-900-crop.jpg?v=d566ca3301",
+  "review": ""
  }
 ]
