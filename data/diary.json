@@ -3414,5 +3414,19 @@
   "tmdb": 1184941,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/2/2/0/1071220-blue-heron-0-600-0-900-crop.jpg?v=d5d52f31b6",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1663718805",
+  "slug": "minnie-and-moskowitz",
+  "title": "Minnie and Moskowitz",
+  "year": 1971,
+  "watchedDate": "2026-12-29",
+  "published": "Tue, 29 Dec 2026 23:37:41 +1300",
+  "rewatch": false,
+  "rating": 4.5,
+  "liked": true,
+  "tmdb": 24349,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/8/3/6/36836-minnie-and-moskowitz-0-600-0-900-crop.jpg?v=a4b961c8a7",
+  "review": ""
  }
 ]
