@@ -835,5 +835,14 @@
   "watchlist": 12,
   "films": 10597,
   "directors": 1137
+ },
+ "2026-12-30": {
+  "found": 2118,
+  "total": 2242,
+  "rated": 2089,
+  "avg": 3.298,
+  "watchlist": 12,
+  "films": 10597,
+  "directors": 1137
  }
 }
