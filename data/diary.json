@@ -3456,5 +3456,19 @@
   "tmdb": 52109,
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/7/6/6/13766-love-streams-0-600-0-900-crop.jpg?v=944feb2e19",
   "review": ""
+ },
+ {
+  "id": "letterboxd-watch-1669143208",
+  "slug": "gloria",
+  "title": "Gloria",
+  "year": 1980,
+  "watchedDate": "2026-12-31",
+  "published": "Fri, 1 Jan 2027 03:35:55 +1300",
+  "rewatch": false,
+  "rating": null,
+  "liked": true,
+  "tmdb": 10889,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/6/5/2/4/6524-gloria-0-600-0-900-crop.jpg?v=a561a0493d",
+  "review": ""
  }
 ]
