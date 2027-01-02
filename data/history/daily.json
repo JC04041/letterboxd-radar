@@ -862,5 +862,14 @@
   "watchlist": 12,
   "films": 10597,
   "directors": 1137
+ },
+ "2027-01-02": {
+  "found": 2122,
+  "total": 2242,
+  "rated": 2091,
+  "avg": 3.298,
+  "watchlist": 12,
+  "films": 10597,
+  "directors": 1137
  }
 }
